@@ -16,7 +16,7 @@ services:
       - "2181:2181"    # ZooKeeper port (optionnel)
     volumes:
       - type: bind
-        source: C:/Users/pc/Documents/hadoop_project
+        source: C:/Users/ouahj/Documents/hadoop_project
         target: /shared_volume
     networks:
       - hadoop-net
@@ -49,7 +49,7 @@ services:
     networks:
       - hadoop-net
     ports:
-      - "8087:8080"  # Interface web Kafka UI
+      - "8080:8080"  # Interface web Kafka UI
     environment:
       KAFKA_CLUSTERS_0_NAME: KafkaCluster
       KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: hadoop-master:9092,hadoop-master:9093,hadoop-master:9094
